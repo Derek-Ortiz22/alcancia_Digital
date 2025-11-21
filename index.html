@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcanzia digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+    <h2>TU ALCANZIA DIGITAL DE CONFIANZA</h2>
+    </header>
+
+    <h3>¿Como funciona?</h3>
+    <ol>
+        <li>Selecciona el tipo de billete</li>
+        <li>Selecciona cuantos meteras</li>
+        <li>Selecciona el tipo de moneda</li>
+        <li>Seleccioana cuantas meterás</li>
+        <li>Guarda</li>
+        <li>Si quieres retirar, revisa primero tu fondo de ahorro</li>
+    </ol>
+    <br>
+    <form id="billetes">
+        <select id="tipoBillete">
+            <option value="$20">$20</option>
+            <option value="$50">$50</option>
+            <option value="$100">$100</option>
+            <option value="$200">$200</option>
+            <option value="$500">$500</option>
+        </select>
+        <input id= "cantidadBillete"type="number" placeholder="Cuantos: Ejemplo 4" required>
+        <select id="tipoMoneda"> 
+            <option value="ninguna">Ninguna</option>
+            <option value="$1">$1</option>
+            <option value="$2">$2</option>
+            <option value="$5">$5</option>
+            <option value="$10">$10</option>
+        </select>
+        <input id= "cantidadMoneda"type="number" placeholder="Cuantas: Ejemplo 4" required>
+        <input type="submit" id="btnGuardar" value="Guardar">
+    </form>
+    <h2>Listado de ahorros</h2>
+    <div id="listaAhorros"></div>
+
+    <h3>Total ahorrado</h3>
+    <p id="totalAhorro">$0</p>
+
+    <button id="btnRetirar">Retirar dinero</button>
+
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>
